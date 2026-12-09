@@ -64,7 +64,7 @@
 </picture>
 
 <!-- ACTIVITY:START -->
-- `Nov 08` &nbsp;🔨 Pushed to [OfflineTaki](https://github.com/OfirValla/OfflineTaki)
+- Nothing public lately. Probably heads-down on something private.
 <!-- ACTIVITY:END -->
 
 <picture>
